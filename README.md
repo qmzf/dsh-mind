@@ -11,14 +11,14 @@
 
 ## 📦 下载
 
-**最新版：[v1.1.0 Release](https://github.com/umbapalur-cloud/dsh-mind/releases/latest)**
+**最新版：[v1.1.0 Release](https://github.com/qmzf/dsh-mind/releases/latest)**
 
 | 文件 | 用途 |
 |---|---|
 | `dsh-mind-1.1.0.tgz` | **正式分发**，仅含运行时源码与配置（不含备份与测试） |
 | `dsh-mind-v1.1.0.zip` | **完整源码快照**，含回归测试（808 项）与 v1.1.0 升级测试（18 项） |
 
-SHA256 校验值与详细变更见 [v1.1.0 Release 页](https://github.com/umbapalur-cloud/dsh-mind/releases/tag/v1.1.0) 与 [CHANGELOG.md](CHANGELOG.md)。
+SHA256 校验值与详细变更见 [v1.1.0 Release 页](https://github.com/qmzf/dsh-mind/releases/tag/v1.1.0) 与 [CHANGELOG.md](CHANGELOG.md)。
 
 ---
 
