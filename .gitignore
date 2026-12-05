@@ -3,9 +3,13 @@ node_modules/
 .pnpm-store/
 
 # 打包产物（发布走 npm，不把 tgz/zip 提交进仓库）
-dist/
 *.tgz
 *.zip
+
+# 发布产物（dist/ 要提交，供仓库内直接下载）
+!dist/
+!dist/*.tgz
+!dist/*.zip
 
 # 编辑/工具临时文件
 *.bak

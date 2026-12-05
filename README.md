@@ -11,17 +11,21 @@
 
 ## 📦 下载
 
-**最新版：[v1.1.0 Release](https://github.com/qmzf/dsh-mind/releases/latest)**
+直接从仓库拿（不需要 release 页）：
 
-| 文件 | 用途 |
-|---|---|
-| `dsh-mind-1.1.0.tgz` | **正式分发**，仅含运行时源码与配置（不含备份与测试） |
-| `dsh-mind-v1.1.0.zip` | **完整源码快照**，含回归测试（808 项）与 v1.1.0 升级测试（18 项） |
+| 文件 | 用途 | 下载 |
+|---|---|---|
+| `dsh-mind-1.1.0.tgz` | **正式分发**，仅含运行时源码与配置（不含备份与测试） | [dsh-mind-1.1.0.tgz](https://github.com/qmzf/dsh-mind/raw/main/dist/dsh-mind-1.1.0.tgz) |
+| `dsh-mind-v1.1.0.zip` | **完整源码快照**，含回归测试（808 项）与 v1.1.0 升级测试（18 项） | [dsh-mind-v1.1.0.zip](https://github.com/qmzf/dsh-mind/raw/main/dist/dsh-mind-v1.1.0.zip) |
 
-SHA256 校验值与详细变更见 [v1.1.0 Release 页](https://github.com/qmzf/dsh-mind/releases/tag/v1.1.0) 与 [CHANGELOG.md](CHANGELOG.md)。
+SHA256：
+
+- `dsh-mind-1.1.0.tgz`：`FC6ED53AFE7710E693ED8919DE2166567C7FA7939B47BBED720A22C696DE6646`
+- `dsh-mind-v1.1.0.zip`：`7D253FF9DDFF1EBC605BB7305409382E2667A5241BA312F559A589D49B050E72`
+
+详细变更见 [CHANGELOG.md](CHANGELOG.md)。
 
 ---
-
 ## 它解决什么
 
 上下文一压缩，AI 就不知道自己是谁了。
