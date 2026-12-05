@@ -15,8 +15,8 @@
 
 | 文件 | 用途 | 下载 |
 |---|---|---|
-| `dsh-mind-1.1.0.tgz` | **正式分发**，仅含运行时源码与配置（不含备份与测试） | [dsh-mind-1.1.0.tgz](https://github.com/qmzf/dsh-mind/raw/main/dist/dsh-mind-1.1.0.tgz) |
-| `dsh-mind-v1.1.0.zip` | **完整源码快照**，含回归测试（808 项）与 v1.1.0 升级测试（18 项） | [dsh-mind-v1.1.0.zip](https://github.com/qmzf/dsh-mind/raw/main/dist/dsh-mind-v1.1.0.zip) |
+| `dsh-mind-1.1.0.tgz` | **正式分发**，仅含运行时源码与配置（不含备份与测试） | [dsh-mind-1.1.0.tgz](https://fastly.jsdelivr.net/gh/qmzf/dsh-mind@main/dist/dsh-mind-1.1.0.tgz) |
+| `dsh-mind-v1.1.0.zip` | **完整源码快照**，含回归测试（808 项）与 v1.1.0 升级测试（18 项） | 仓库 [dist/](https://github.com/qmzf/dsh-mind/tree/main/dist) 内（需能访问 GitHub raw） |
 
 SHA256：
 
